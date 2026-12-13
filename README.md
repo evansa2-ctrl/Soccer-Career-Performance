@@ -38,3 +38,7 @@ how to use mplsoccer to create shot maps and heatmaps.
 
 I accessed all of my data through FotMob, with the market
 value estimates being provided by SciSports through FotMob.
+
+Separate data files have not been included due to FotMob's
+restrictions on data redistribution. My notebook documents
+the original data sources and how the data was processed.
